@@ -1,10 +1,12 @@
 name: Luogu Daily Check-in
 
-# 云端主跑：每天 UTC 00:13 = 北京时间 08:13，避开整点 Actions 拥堵。
+# 云端主跑：每天 UTC 00:13 = 北京时间 08:13，避开整点 Actions 拥堵；push 也触发一次便于验证。
 on:
   schedule:
     - cron: '13 0 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
 
 jobs:
   checkin:
