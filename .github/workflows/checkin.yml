@@ -4,6 +4,8 @@ name: Luogu Daily Check-in
 on:
   schedule:
     - cron: '13 0 * * *'
+  push:
+    branches: [main]
   workflow_dispatch:
 
 jobs:
